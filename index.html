@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link rel="icon" href="assets/icon/icons8-caballero-hueco-64.png" type="image/png">
+<meta charset="UTF-8">
+<title>Juego 2D</title>
+
+<style>
+body {
+    margin: 0;
+    overflow: hidden;
+    background: black;
+}
+
+/* 🔥 CONTENEDOR */
+#gameContainer {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+}
+
+/* 🎬 VIDEO */
+#bgVideo {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100vw;
+    height: 100vh;
+    transform: translate(-50%, -50%);
+    object-fit: contain; /* 🔥 CLAVE */
+    z-index: -1;
+}
+
+/* 🎮 CANVAS */
+canvas {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100vw;
+    height: 100vh;
+    object-fit: contain;
+}
+</style>
+
+</head>
+<body>
+
+<div id="gameContainer">
+
+    <!-- 🎬 VIDEO -->
+    <video autoplay muted loop id="bgVideo">
+        <source src="assets/video/FONDO_JUEGO2DD.mp4" type="video/mp4">
+    </video>
+
+    <!-- 🎮 CANVAS -->
+    <canvas id="gameCanvas"></canvas>
+
+</div>
+
+<script type="module" src="main.js"></script>
+
+</body>
+</html>
